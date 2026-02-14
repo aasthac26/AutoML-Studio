@@ -104,12 +104,14 @@ AutoML-Studio/
 
 Add screenshots here after running the app:
 
-```
-/screenshots/app_ui.png
-/screenshots/leaderboard.png
-```
+<img width="1919" height="1018" alt="image" src="https://github.com/user-attachments/assets/c3ac7d7f-b7cb-4d58-aa66-5afadce22326" />
+<img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/47282222-5e18-4c8d-8bb7-f173533949f7" />
+<img width="1919" height="966" alt="image" src="https://github.com/user-attachments/assets/49a46c4f-c1d2-43c5-815d-c3ed141cec88" />
+<img width="1919" height="1018" alt="image" src="https://github.com/user-attachments/assets/0571e3bc-4453-4adb-95f3-b4a0c13cd69f" />
 
----
+
+
+
 
 ## 🎯 Use Cases
 
